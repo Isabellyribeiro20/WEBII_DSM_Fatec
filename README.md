@@ -1,6 +1,6 @@
 # 🌐 Desenvolvimento Web II — Flask
 
-Projeto acadêmico desenvolvido para a disciplina de **Desenvolvimento Web II** do curso de **DSM** da **FATEC Olímpia**.
+Lista de exercícios desenvolvido para a disciplina de **Desenvolvimento Web II** do curso de **DSM** da **FATEC Olímpia**.
 
 ---
 
